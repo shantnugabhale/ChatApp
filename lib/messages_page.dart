@@ -57,37 +57,37 @@ class MessagesPage extends StatelessWidget {
                 children: [
                   _buildMessageTile(
                     "Shantnu",
-                    "hii kay karat aahes re tu badya",
+                    "hii kay karat aahes ",
                     "12:30",
                   ),
                   _buildMessageTile(
                     "Nishat",
-                    "hii kay karat aahes re tu badya",
+                    "hii kay karat aahes re tu",
                     "12:30",
                   ),
                   _buildMessageTile(
                     "Dharmraj",
-                    "hii kay karat aahes re tu badya",
+                    "hii kay karat aahes re tu ",
                     "12:30",
                   ),
                   _buildMessageTile(
                     "Aniket",
-                    "hii kay karat aahes re tu badya",
+                    "hii kay karat aahes re ",
                     "12:30",
                   ),
                   _buildMessageTile(
                     "Avinash",
-                    "hii kay karat aahes re tu badya",
+                    "hii kay karat aahes",
                     "12:30",
                   ),
                   _buildMessageTile(
                     "Rohini",
-                    "hii kay karat aahes re tu badya",
+                    "hii kay karat aahes",
                     "12:30",
                   ),
                   _buildMessageTile(
                     "gaurav",
-                    "hii kay karat aahes re tu badya",
+                    "hii kay karat aahes re tu ",
                     "12:30",
                   ),
                 ],

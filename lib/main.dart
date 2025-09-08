@@ -1,5 +1,5 @@
-import 'package:chatapp/core/theme.dart';
-import 'package:chatapp/messages_page.dart';
+import 'package:chatapp/chat_page.dart';
+import 'package:chatapp/core/theme.dart'; 
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
       title: 'Chat App',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.darkTheme,
-      home: MessagesPage(),
+      home: ChatPage(),
     );
   }
 }
